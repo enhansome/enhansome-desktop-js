@@ -17,11 +17,11 @@
                 "id": 9384267,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-28T13:39:12Z",
-                "open_issues": 809,
+                "last_commit": "2026-11-29T13:31:56Z",
+                "open_issues": 815,
                 "owner": "electron",
                 "repo": "electron",
-                "stars": 124170,
+                "stars": 124195,
                 "topics": [
                   "c-plus-plus",
                   "chrome",
@@ -48,11 +48,11 @@
                 "id": 3100121,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T20:50:45Z",
+                "last_commit": "2026-11-28T19:13:44Z",
                 "open_issues": 914,
                 "owner": "nwjs",
                 "repo": "nw.js",
-                "stars": 41139,
+                "stars": 41137,
                 "topics": [
                   "desktop",
                   "javascript",
@@ -108,7 +108,7 @@
                 "open_issues": 144,
                 "owner": "neutralinojs",
                 "repo": "neutralinojs",
-                "stars": 8700,
+                "stars": 8699,
                 "topics": [
                   "c-plus-plus",
                   "cross-platform",
@@ -137,11 +137,11 @@
                 "id": 1233290067,
                 "language": "Zig",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T15:55:18Z",
-                "open_issues": 196,
+                "last_commit": "2026-11-29T15:58:42Z",
+                "open_issues": 207,
                 "owner": "vercel-labs",
                 "repo": "native",
-                "stars": 7866,
+                "stars": 7867,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:24:11.350Z"
@@ -159,10 +159,10 @@
                 "language": "Rust",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T11:07:42Z",
-                "open_issues": 204,
+                "open_issues": 205,
                 "owner": "tauri-apps",
                 "repo": "wry",
-                "stars": 5076,
+                "stars": 5078,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:24:11.350Z"
@@ -306,7 +306,7 @@
                 "language": "C",
                 "license": "MIT",
                 "last_commit": "2026-11-25T06:05:53Z",
-                "open_issues": 9,
+                "open_issues": 11,
                 "owner": "tarwin",
                 "repo": "tinyjsapp",
                 "stars": 1465,
@@ -479,7 +479,7 @@
                 "open_issues": 89,
                 "owner": "kusti8",
                 "repo": "proton-native",
-                "stars": 10866,
+                "stars": 10865,
                 "topics": [
                   "cross-platform",
                   "desktop",
@@ -585,10 +585,10 @@
                 "language": "C++",
                 "license": "MIT",
                 "last_commit": "2026-11-26T16:24:14Z",
-                "open_issues": 192,
+                "open_issues": 229,
                 "owner": "react",
                 "repo": "yoga",
-                "stars": 18968,
+                "stars": 18969,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:24:11.350Z"
@@ -731,7 +731,7 @@
             "open_issues": 0,
             "owner": "vercel",
             "repo": "pkg",
-            "stars": 24289,
+            "stars": 24288,
             "topics": [
               "binaries",
               "cli",
@@ -976,7 +976,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:07:05.881Z",
+    "last_updated": "2026-11-29T16:10:57.893Z",
     "original_repository_info": {
       "archived": false,
       "description": "🖥️ A list of awesome packages and frameworks for implementing javascript applications on the desktop",
