@@ -17,11 +17,11 @@
                 "id": 9384267,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-12-03T08:17:06Z",
-                "open_issues": 817,
+                "last_commit": "2027-01-02T13:29:21Z",
+                "open_issues": 888,
                 "owner": "electron",
                 "repo": "electron",
-                "stars": 124277,
+                "stars": 124747,
                 "topics": [
                   "c-plus-plus",
                   "chrome",
@@ -48,11 +48,11 @@
                 "id": 3100121,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T19:13:44Z",
-                "open_issues": 914,
+                "last_commit": "2026-12-21T00:28:12Z",
+                "open_issues": 924,
                 "owner": "nwjs",
                 "repo": "nw.js",
-                "stars": 41139,
+                "stars": 41138,
                 "topics": [
                   "desktop",
                   "javascript",
@@ -87,7 +87,7 @@
                 "open_issues": 57,
                 "owner": "GoogleChromeLabs",
                 "repo": "carlo",
-                "stars": 9234,
+                "stars": 9225,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:24:11.350Z"
@@ -102,13 +102,13 @@
                 "description": "Portable and lightweight cross-platform desktop application development framework",
                 "homepage": "https://neutralino.js.org",
                 "id": 138368259,
-                "language": "C",
+                "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-03T00:35:00Z",
-                "open_issues": 144,
+                "last_commit": "2027-01-02T09:44:58Z",
+                "open_issues": 80,
                 "owner": "neutralinojs",
                 "repo": "neutralinojs",
-                "stars": 8703,
+                "stars": 8732,
                 "topics": [
                   "c-plus-plus",
                   "cross-platform",
@@ -137,11 +137,11 @@
                 "id": 1233290067,
                 "language": "Zig",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-03T08:55:59Z",
-                "open_issues": 240,
+                "last_commit": "2026-12-29T05:35:06Z",
+                "open_issues": 265,
                 "owner": "vercel-labs",
                 "repo": "native",
-                "stars": 7872,
+                "stars": 7903,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:24:11.350Z"
@@ -158,11 +158,11 @@
                 "id": 279089942,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T06:02:29Z",
-                "open_issues": 208,
+                "last_commit": "2026-12-30T09:08:48Z",
+                "open_issues": 240,
                 "owner": "tauri-apps",
                 "repo": "wry",
-                "stars": 5085,
+                "stars": 5116,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:24:11.350Z"
@@ -183,7 +183,7 @@
                 "open_issues": 281,
                 "owner": "ultralight-ux",
                 "repo": "Ultralight",
-                "stars": 5037,
+                "stars": 5048,
                 "topics": [
                   "cross-platform",
                   "desktop-apps",
@@ -220,7 +220,7 @@
                 "open_issues": 21,
                 "owner": "pojala",
                 "repo": "electrino",
-                "stars": 4391,
+                "stars": 4389,
                 "topics": [
                   "desktop",
                   "electron",
@@ -248,7 +248,7 @@
                 "open_issues": 58,
                 "owner": "wan9chi",
                 "repo": "DeskGap",
-                "stars": 1810,
+                "stars": 1807,
                 "topics": [
                   "cpp",
                   "javascript",
@@ -277,7 +277,7 @@
                 "open_issues": 43,
                 "owner": "webview",
                 "repo": "webview_deno",
-                "stars": 1588,
+                "stars": 1590,
                 "topics": [
                   "deno",
                   "deno-bindings",
@@ -305,11 +305,11 @@
                 "id": 1298525415,
                 "language": "C",
                 "license": "MIT",
-                "last_commit": "2026-12-01T01:07:38Z",
-                "open_issues": 13,
+                "last_commit": "2026-12-30T04:54:00Z",
+                "open_issues": 3,
                 "owner": "tarwin",
                 "repo": "tinyjsapp",
-                "stars": 1477,
+                "stars": 1516,
                 "topics": []
               },
               "first_seen": "2026-11-27T17:24:54.233Z"
@@ -425,7 +425,7 @@
                 "open_issues": 28,
                 "owner": "mimecorg",
                 "repo": "vuido",
-                "stars": 6037,
+                "stars": 6033,
                 "topics": [
                   "desktop",
                   "libui",
@@ -479,7 +479,7 @@
                 "open_issues": 89,
                 "owner": "kusti8",
                 "repo": "proton-native",
-                "stars": 10867,
+                "stars": 10861,
                 "topics": [
                   "cross-platform",
                   "desktop",
@@ -503,10 +503,10 @@
                 "language": "C++",
                 "license": "MIT",
                 "last_commit": "2026-05-03T17:50:16Z",
-                "open_issues": 100,
+                "open_issues": 102,
                 "owner": "nodegui",
                 "repo": "nodegui",
-                "stars": 9234,
+                "stars": 9230,
                 "topics": [
                   "cross-platform",
                   "desktop",
@@ -584,11 +584,11 @@
                 "id": 18503721,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-12-03T08:25:27Z",
-                "open_issues": 196,
+                "last_commit": "2026-12-30T06:33:50Z",
+                "open_issues": 202,
                 "owner": "react",
                 "repo": "yoga",
-                "stars": 18972,
+                "stars": 19001,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:24:11.350Z"
@@ -609,7 +609,7 @@
                 "open_issues": 13,
                 "owner": "yue",
                 "repo": "yue",
-                "stars": 3614,
+                "stars": 3612,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:24:11.350Z"
@@ -638,10 +638,10 @@
             "language": "TypeScript",
             "license": "BSD-2-Clause",
             "last_commit": "2026-07-30T13:59:13Z",
-            "open_issues": 73,
+            "open_issues": 74,
             "owner": "max-mapper",
             "repo": "menubar",
-            "stars": 6783,
+            "stars": 6778,
             "topics": []
           },
           "first_seen": "2026-08-28T19:24:11.350Z"
@@ -731,7 +731,7 @@
             "open_issues": 0,
             "owner": "vercel",
             "repo": "pkg",
-            "stars": 24289,
+            "stars": 24272,
             "topics": [
               "binaries",
               "cli",
@@ -757,7 +757,7 @@
             "open_issues": 163,
             "owner": "nexe",
             "repo": "nexe",
-            "stars": 13572,
+            "stars": 13560,
             "topics": [
               "binaries",
               "binary",
@@ -816,7 +816,7 @@
             "open_issues": 100,
             "owner": "pmq20",
             "repo": "node-packer",
-            "stars": 3060,
+            "stars": 3058,
             "topics": [
               "enclose-io",
               "libsquash",
@@ -866,7 +866,7 @@
             "open_issues": 0,
             "owner": "leafac",
             "repo": "caxa",
-            "stars": 698,
+            "stars": 697,
             "topics": [
               "linux",
               "macos",
@@ -891,10 +891,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-07-08T22:13:54Z",
-            "open_issues": 5,
+            "open_issues": 6,
             "owner": "mongodb-js",
             "repo": "boxednode",
-            "stars": 658,
+            "stars": 657,
             "topics": []
           },
           "first_seen": "2026-08-28T19:24:11.350Z"
@@ -976,7 +976,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T08:56:00.149Z",
+    "last_updated": "2027-01-02T14:25:37.023Z",
     "original_repository_info": {
       "archived": false,
       "description": "🖥️ A list of awesome packages and frameworks for implementing javascript applications on the desktop",
@@ -985,10 +985,10 @@
       "language": null,
       "license": "NOASSERTION",
       "last_commit": "2026-11-27T16:49:42Z",
-      "open_issues": 7,
+      "open_issues": 9,
       "owner": "styfle",
       "repo": "awesome-desktop-js",
-      "stars": 874,
+      "stars": 875,
       "topics": [
         "awesome",
         "awesome-list",
